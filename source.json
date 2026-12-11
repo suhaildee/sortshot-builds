@@ -1,0 +1,42 @@
+{
+  "name": "Sortshot test builds",
+  "identifier": "com.sifr.sortshot.source",
+  "subtitle": "Turn screenshots into to-dos",
+  "description": "Test builds of Sortshot, built automatically from the main branch.",
+  "iconURL": "https://raw.githubusercontent.com/suhaildee/sortshot-builds/main/icon.png",
+  "tintColor": "#3D6BFF",
+  "apps": [
+    {
+      "name": "Sortshot",
+      "bundleIdentifier": "com.sifr.sortshot",
+      "developerName": "Sifr Inc.",
+      "subtitle": "Turn screenshots into to-dos",
+      "localizedDescription": "You meant to do it. Now you will. Find the events, recipes, places and to-dos buried in your screenshots and put them where they belong. First 50 sorted free.",
+      "iconURL": "https://raw.githubusercontent.com/suhaildee/sortshot-builds/main/icon.png",
+      "tintColor": "#3D6BFF",
+      "category": "productivity",
+      "versions": [
+        {
+          "version": "1.0",
+          "buildVersion": "3",
+          "date": "2026-12-11T20:48:33Z",
+          "size": 1406955,
+          "downloadURL": "https://raw.githubusercontent.com/suhaildee/sortshot-builds/main/Sortshot-3.ipa",
+          "localizedDescription": "Test build 3. Includes the Settings > Staging > Premium mode switch.",
+          "minOSVersion": "17.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [
+          "com.apple.security.application-groups"
+        ],
+        "privacy": {
+          "NSCalendarsWriteOnlyAccessUsageDescription": "So you can add events from your screenshots to your calendar.",
+          "NSPhotoLibraryUsageDescription": "Sortshot reads your screenshots on your iPhone to find events, products, places, recipes and to-dos. Your screenshots are never uploaded.",
+          "NSRemindersFullAccessUsageDescription": "So you can turn to-dos from your screenshots into reminders."
+        }
+      }
+    }
+  ],
+  "news": []
+}
